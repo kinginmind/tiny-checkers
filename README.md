@@ -1,7 +1,11 @@
 # Tiny Checkers
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/kinginmind/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/kinginmind/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 A checkers (English draughts) engine in one Python file under 4 KB,
-written for the make.fun tiny-checkers bounty.
+written for the [make.fun](https://make.fun/bounty/tiny-checkers-01-run-20261201) tiny-checkers bounty.
 
 `main.py` plays the house ladder through the env at `$MAKEFUN_ENV_URL`:
 alpha-beta search to a fixed node budget with iterative deepening,
