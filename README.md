@@ -11,3 +11,17 @@ mobility and endgame scaling. No model calls, no wall clock in the
 search, no randomness — the same positions always give the same moves.
 
 Run: `MAKEFUN_ENV_URL=http://localhost:8080 python3 -P -s main.py`
+
+## Revision: node budget 10,000 -> 12,000
+
+Diagnosis: the first build's 160-point Elo gap between the unminified
+engine and the shipped file was mostly trial noise, not a minification
+slip — perft counts and eval values are identical, and the same shipped
+file scored 1066 on one house draw and 1141 on another. A/B trials on
+the kit env (fixed house seed, so trials replay identically) plus
+20-game self-play matches showed that restoring the late-move reduction
+from the unminified version made the engine weaker (self-play 0-4, mean
+trial Elo 1088 vs 1141), while raising the fixed node budget from 10,000
+to 12,000 made it stronger (self-play 4-1, mean trial Elo 1140 vs 1141,
+same positions same moves). Clock use at 12,000 nodes: 236-249 s of the
+360 s trial clock, slowest move 0.50 s of the 10 s limit.

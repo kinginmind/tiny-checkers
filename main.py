@@ -16,7 +16,7 @@ for s in range(32):
 E=[0]*160
 for s in range(32):
  r=R[s];f=F[s];E[32+s]=100+8*r+5*(r==0);E[96+s]=-(100+8*(7-r)+5*(r==7));k=7-abs(2*r-7)+min(4,7-abs(2*f-7));E[64+s]=175+k;E[128+s]=-175-k
-I=10**6;B=10000;C=0;H={};K=[[None,None] for _ in range(64)];Y={}
+I=10**6;B=12000;C=0;H={};K=[[None,None] for _ in range(64)];Y={}
 def f(b,s,p,t,c,o):
  y=False
  for l,m in J[p][s]:
